@@ -10,11 +10,11 @@ Meeting materials and notes are posted on the [Meetings](https://github.com/HWO-
 ## Team
 
 Co-Chairs:
-* John Grunsfeld
+* John Grunsfeld, Endless Frontier Associates
 * Julie Van Campen, NASA GSFC
 
-Steering Committee:
-* TBD
+Steering Committee Lead:
+* Rudranarayan Mukherjee, JLP
 
 ## Sub-Groups
 The Servicing WG has no SGs at this time.
