@@ -25,3 +25,9 @@ Here is the attendance list:
 
 And here is the auto-transcript.  
 [HWO Servicing Community meeting.docx](https://github.com/user-attachments/files/15683799/HWO.Servicing.Community.meeting.docx)
+
+
+
+
+
+https://github.com/HWO-GOMAP-Working-Groups/Servicing/blob/main/Public%202024%20HWO%20Servicing%20Workshop%20Agenda%20Ver_Jul3.pdf
